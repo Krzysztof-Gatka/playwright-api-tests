@@ -1,0 +1,19 @@
+{
+  "name": "playwright-api-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automated REST API tests in Playwright + TypeScript for the Restful Booker demo API",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "zod": "^4.6.7"
+  }
+}
